@@ -1,0 +1,42 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f2f2f2;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+#game-container {
+  padding: 40px;
+}
+
+#scoreboard {
+  margin-bottom: 20px;
+  font-size: 1.5em;
+}
+
+#box {
+  width: 50px;
+  height: 50px;
+  background-color: crimson;
+  position: absolute;
+  display: none;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: top 0.1s, left 0.1s;
+}
+
+#start-button {
+  margin-top: 40px;
+  padding: 10px 20px;
+  font-size: 1em;
+  background-color: #008cba;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#start-button:hover {
+  background-color: #005f5f;
+}
